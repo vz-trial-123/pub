@@ -1,2 +1,3 @@
-# pub
-Trial: public repository, invented content
+# Trial public repo
+
+This README mentions zebraone and nothing real.
